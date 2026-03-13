@@ -1,0 +1,78 @@
+
+/* ----------------------------------------------------- */
+/*  STYLISATION PROFIL (Inspiré de recherche-voyage)     */
+/* ----------------------------------------------------- */
+
+.profile-page {
+    max-width: 900px;
+    margin: 0 auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: #333;
+}
+
+.profile-page h1,
+.profile-page h2 {
+    color: #4a4a4a;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.profile-page .btn-action {
+    background: #6c63ff;
+    color: #fff;
+    padding: 10px 22px;
+    border-radius: 25px;
+    border: none;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.profile-page .btn-action:hover {
+    background: #5a52d5;
+    color: #fff;
+    text-decoration: none;
+}
+
+.profile-page table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+}
+
+.profile-page th {
+    background: #f2f0ff;
+    color: #4a4a4a;
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border-bottom: 2px solid #e0dbff;
+}
+
+.profile-page td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    vertical-align: middle;
+}
+
+.profile-page tr:last-child td {
+    border-bottom: none;
+}
+
+.profile-page .empty-state {
+    background: #f8f9fa;
+    border: 1px dashed #ced4da;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: center;
+    color: #6c757d;
+}
